@@ -1,6 +1,6 @@
 # ARIUNA
 
-We are a technology startup focused on developing situational awareness platforms for regulated industries.
+We’re a technology startup building a real-time situational awareness platform for enterprises in highly regulated industries, including energy and defense.
 
 We don’t follow hype — we rely on discipline. In a world obsessed with the next big thing, we stay grounded.  
 No buzzwords. No shortcuts. Just hard work, clarity, and long-term impact.
